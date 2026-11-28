@@ -1,0 +1,5 @@
+operation,target
+sync,serveur-01
+backup,base-clients
+FAIL,service-paiement
+cleanup,cache-temp

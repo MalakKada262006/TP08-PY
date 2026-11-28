@@ -1,0 +1,7 @@
+[2026-11-28T21:50:19] [INFO] Début du traitement du lot 'operations.csv'.
+[2026-11-28T21:50:19] [INFO] Ligne 1 — Début : sync sur serveur-01
+[2026-11-28T21:50:19] [INFO] Ligne 1 — Fin : SYNC(serveur-01) exécuté
+[2026-11-28T21:50:19] [INFO] Ligne 2 — Début : backup sur base-clients
+[2026-11-28T21:50:19] [INFO] Ligne 2 — Fin : BACKUP(base-clients) exécuté
+[2026-11-28T21:50:19] [INFO] Ligne 3 — Début : FAIL sur service-paiement
+[2026-11-28T21:50:19] [ERROR] Fin avec erreur (RuntimeError: Échec simulé de l'opération 'FAIL' sur 'service-paiement') pour 'operations.csv'.

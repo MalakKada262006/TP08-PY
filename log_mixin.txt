@@ -1,0 +1,6 @@
+[2026-11-28T21:26:31] [API Paiement] Connexion établie.
+[2026-11-28T21:26:31] [API Paiement] Transaction validée.
+[2026-11-28T21:26:31] [API Paiement] Déconnexion propre.
+[2026-11-28T21:27:44] [API Paiement] Connexion établie.
+[2026-11-28T21:27:44] [API Paiement] Transaction validée.
+[2026-11-28T21:27:44] [API Paiement] Déconnexion propre.
